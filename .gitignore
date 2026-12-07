@@ -1,0 +1,22 @@
+# Gradle / Android build output
+.gradle/
+.gradle-user-home/
+**/.gradle/
+**/build/
+local.properties
+*.apk
+*.aab
+captures/
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+
+# Keystores and signing material
+*.jks
+*.keystore
+keystore.properties
+
+# OS noise
+.DS_Store
+Thumbs.db
